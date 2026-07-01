@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DesignHub | Student Design Competition Discovery & Submission Platform</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Centralized design competition discovery and unified submission tracking platform for students and organizers.">
+  <meta name="keywords" content="design competition, student portfolio, UI/UX, architecture, graphic design, submission tracker">
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Ambient Background Orbs -->
+  <div class="bg-glow bg-glow-primary"></div>
+  <div class="bg-glow bg-glow-secondary"></div>
+
+  <!-- Master Layout -->
+  <div class="layout-wrapper">
+    <!-- Main Navigation Header -->
+    <header class="app-header">
+      <div class="header-container">
+        <a href="#/" class="brand-logo" id="nav-brand-logo">
+          <span class="logo-icon"></span>
+          <span class="logo-text">Design<span>Hub</span></span>
+        </a>
+        
+        <nav class="nav-links" id="main-nav-links">
+          <!-- Dynamically populated via app.js -->
+        </nav>
+
+        <div class="nav-auth-section" id="nav-auth-section">
+          <!-- Dynamically populated via app.js -->
+        </div>
+      </div>
+    </header>
+
+    <!-- Dynamic Content Mount Point -->
+    <main class="app-main" id="app-root">
+      <!-- Loading indicator during initial bootstrap -->
+      <div class="initial-loader">
+        <div class="spinner"></div>
+        <p>Loading DesignHub...</p>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="footer-container">
+        <p>&copy; 2026 DesignHub Platform. Elevating Student Design Ecosystems globally.</p>
+        <div class="footer-links">
+          <a href="#/competitions">Browse</a>
+          <a href="https://www.nid.edu" target="_blank" rel="noopener">National Institute of Design</a>
+          <a href="https://wdo.org" target="_blank" rel="noopener">World Design Organization</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Core Javascript Bootstrapper -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
